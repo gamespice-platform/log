@@ -1,0 +1,30 @@
+# Runtime scripts checked by gs-ci scripts/check-gd-perf.py (tools/gd_perf_lint.py).
+# One fnmatch glob per line over tracked paths. Baseline: ci/efficiency/gd-perf.tsv (shrink only).
+addons/gs_log/core/gs_log_buffer.gd
+addons/gs_log/core/gs_log_config.gd
+addons/gs_log/core/gs_log_event.gd
+addons/gs_log/core/gs_log_gate.gd
+addons/gs_log/core/gs_log_redactor.gd
+addons/gs_log/formats/gs_log_format.gd
+addons/gs_log/formats/gs_log_format_datadog.gd
+addons/gs_log/formats/gs_log_format_elastic.gd
+addons/gs_log/formats/gs_log_format_gelf.gd
+addons/gs_log/formats/gs_log_format_loki.gd
+addons/gs_log/formats/gs_log_format_ndjson.gd
+addons/gs_log/formats/gs_log_format_otlp.gd
+addons/gs_log/formats/gs_log_format_sentry.gd
+addons/gs_log/formats/gs_log_format_seq.gd
+addons/gs_log/formats/gs_log_format_splunk.gd
+addons/gs_log/gs_log_plugin.gd
+addons/gs_log/runtime/gs_log_commands.gd
+addons/gs_log/runtime/gs_log_router.gd
+addons/gs_log/runtime/gs_log_sql_schema.gd
+addons/gs_log/sinks/gs_log_target.gd
+addons/gs_log/sinks/gs_log_target_file.gd
+addons/gs_log/sinks/gs_log_target_http.gd
+addons/gs_log/sinks/gs_log_target_memory.gd
+addons/gs_log/sinks/gs_log_target_sql.gd
+addons/gs_log/sinks/gs_log_target_syslog.gd
+
+# Run once or per event (specs, validation, parsing, serialization), not per frame:
+cold+: ^(from_.*|to_.*|describe.*|specs|cvar_specs|set_cvar|follow_cvars|validate.*|parse_.*|_parse_.*|serialize.*|deserialize.*|save.*|_save.*|open.*|close.*|start.*|stop.*|connect.*|disconnect.*)$
