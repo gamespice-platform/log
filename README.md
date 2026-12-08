@@ -6,9 +6,24 @@ Where your game's log lines go. Every [**GameSpice**](https://gamespice.net) add
 
 `GSLog` stays the front door and your calls do not change. GameSpice Log plugs in behind it.
 
-## Install
+## Install / Getting started
 
 Copy `addons/gs_log/` and gs-core's `addons/gs_core/` into your project and enable gs-log under **Project > Project Settings > Plugins**. There is no autoload: you create a `GSLogRouter` where you want one.
+
+```bash
+git clone https://github.com/gamespice-platform/log
+cp -r log/addons/gs_log your-project/addons/   # then enable the plugin
+```
+
+## What it does
+
+| Topic | What it does |
+| --- | --- |
+| Levels | `FATAL` is for a crash or total breakage (boot failed, the listener could not open). |
+| Wire formats | A new format is one small file: build the body, name the path and header, say what success looks like. |
+| The `log` command | `GSLogCommands` is a console command that works with a client or server console without GameSpice Log depending on either: |
+| Browser builds | A web build has no UDP, raw TCP or readable files. |
+| More | [docs/design.md](docs/design.md) explains the choices, [docs/wiring.md](docs/wiring.md) how to hook it into a game, [docs/history.md](docs/history.md) the decisions over time. |
 
 ## Quick start
 
@@ -187,6 +202,12 @@ Zee's Games is a collection of games I made on GameSpice, for demonstration and 
 No shipped game uses it yet; the example scene shows it.
 
 The whole collection is at [zeesgames.com](https://zeesgames.com).
+
+## Documentation
+
+- [`docs/design.md`](docs/design.md): Design.
+- [`docs/history.md`](docs/history.md): History.
+- [`docs/wiring.md`](docs/wiring.md): Wiring.
 
 ## Status
 
