@@ -188,11 +188,7 @@ No shipped game uses it yet; the example scene shows it.
 
 The whole collection is at [zeesgames.com](https://zeesgames.com).
 
-## Licence
-
-MIT. See [LICENSE](LICENSE).
-
-## Status: work in progress
+## Status
 
 GameSpice is large and still a big work in progress, in active development. A lot of it works, but it is not ready for general use yet. APIs, addon versions and layouts can change, so expect rough edges and breaking changes. No dates are promised.
 
@@ -200,6 +196,9 @@ It is also a very large codebase: 94 public repositories in this organisation, m
 
 - Works today: Where your game's log lines go. Every **GameSpice** addon already writes through `GSLog` (from GameSpice Core); gs-log decides what happens to those records next: a rotating file, a memory ring, syslog and more.
 - Tested: headless suite `log_selftest.tscn`.
-- In use: games in Zee's Games run it on live servers.
 - Not ready: the API is still moving; the latest tag is `v0.1.11` and any tag can still bring breaking changes.
 - Problems and plans: [issue tracker](https://github.com/gamespice-platform/log/issues).
+
+## Licence
+
+MIT. See [LICENSE](LICENSE).
