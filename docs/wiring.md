@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # Wiring
 
 How a process gets a destination for its logs and an operator gets the `log` command. GameSpice Log itself attaches as a `GSLog` sink, so no addon in the family needed a line changed to use it.

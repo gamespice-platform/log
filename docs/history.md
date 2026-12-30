@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # History
 
 Bugs found by running rather than reading. Both engine ones were invisible to `--check-only`, and one was invisible to an assertion about the value's length.

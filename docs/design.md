@@ -1,3 +1,5 @@
+<p align="right"><a href="../README.md">← Back to README</a></p>
+
 # Design
 
 What gs-log is in relation to gs-core's `GSLog`, what the levels mean operationally, and the decisions in the pipeline worth not reversing. How it reaches a server and its console is [wiring.md](wiring.md); the bugs are [history.md](history.md).
