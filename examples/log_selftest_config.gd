@@ -81,11 +81,11 @@ func _test_config() -> void:
 
 
 func _test_cfg_layout() -> void:
-	_section("log.yml: cfg/addons/gs_log wins over the flat file, cfg/server/addons/gs_log wins over both")
+	_section("log.yml: cfg/addon/gs_log wins over the flat file, cfg/server/addon/gs_log wins over both")
 
 	var legacy := "user://gs_log_selftest_legacy"
-	var addon_dir := "user://cfg/addons/gs_log"
-	var server_dir := "user://cfg/server/addons/gs_log"
+	var addon_dir := "user://cfg/addon/gs_log"
+	var server_dir := "user://cfg/server/addon/gs_log"
 	GSPaths.remove_tree(addon_dir)
 	GSPaths.remove_tree(server_dir)
 	GSPaths.remove_tree(legacy)

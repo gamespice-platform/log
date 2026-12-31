@@ -166,7 +166,7 @@ func sensitive_keys() -> PackedStringArray:
 	return PackedStringArray(["remote_token", "sentry_dsn"])
 
 
-## Applies [param file_name] from `cfg/addons/gs_log/`, then the operator's `cfg/server/addons/gs_log/`.
+## Applies [param file_name] from `cfg/addon/gs_log/`, then the operator's `cfg/server/addon/gs_log/`.
 ## A flat [param legacy_dir]/[param file_name] is still read (one WARN) while no new copy exists.
 ## Secrets stay file-only: the environment and command line still refuse them.
 func apply_cfg_file(file_name: String = "log.yml", legacy_dir: String = "res://cfg") -> GSResult:
