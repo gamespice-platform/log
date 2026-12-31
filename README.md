@@ -2,6 +2,8 @@
 
 Where your game's log lines go. Every [**GameSpice**](https://gamespice.net) addon already writes through `GSLog` (from [GameSpice Core](https://github.com/gamespice-platform/core)); gs-log decides what happens to those records next: a rotating file, a memory ring, syslog, a database table or a hosted log service. It also filters, hides secrets, collapses floods and batches, once, in front of every destination. Part of TMC's open source **GameSpice** collection (MIT licence).
 
+Requires Godot 4.7+.
+
 > gs-log is a [GameSpice](https://gamespice.net) addon, MIT licensed and built with Claude Code. It has a headless suite, `examples/log_selftest.tscn`. The games in [Zee's Games](https://zeesgames.com) are built on the GameSpice addons and run on live servers; none of them routes its logs through this addon yet.
 
 `GSLog` stays the front door and your calls do not change. GameSpice Log plugs in behind it.
